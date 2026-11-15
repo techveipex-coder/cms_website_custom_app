@@ -2,24 +2,32 @@
  {
   "company_name": "Mckee Blackwell Traders",
   "country": "British Indian Ocean Territory",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "sicuc@mailinator.com",
   "full_name": "Kay Nguyen",
   "interested_in_services": [
    {
-    "interested_in_services": "Cloud Services"
+    "interested_in_services": "Cloud Services",
+    "parent": "3t1i1r85se",
+    "parentfield": "interested_in_services",
+    "parenttype": "Demo Form"
    }
   ],
   "interested_in_technology": [
    {
-    "interested_in_technology": "Automated Voice & Calls"
+    "interested_in_technology": "Automated Voice & Calls",
+    "parent": "3t1i1r85se",
+    "parentfield": "interested_in_technology",
+    "parenttype": "Demo Form"
    }
   ],
   "interstedin": [
    {
-    "interested_in_product": null
+    "interested_in_product": null,
+    "parent": "3t1i1r85se",
+    "parentfield": "interstedin",
+    "parenttype": "Demo Form"
    }
   ],
   "message": "Ea excepturi dolore",
@@ -30,7 +38,6 @@
  {
   "company_name": "TEST",
   "country": "Egypt",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "techveipex@gmail.com",
@@ -46,7 +53,6 @@
  {
   "company_name": "TEST",
   "country": "Egypt",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "techveipex@gmail.com",
@@ -62,7 +68,6 @@
  {
   "company_name": "TEST",
   "country": "Egypt",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "techveipex@gmail.com",
@@ -78,7 +83,6 @@
  {
   "company_name": "Eum quo ut dolore neque architecto ipsum",
   "country": "Egypt",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "Veritatis id in beatae nihil et vel mollit vel labore ex quisquam aut in laboris et et fugiat",
@@ -94,7 +98,6 @@
  {
   "company_name": "TEST",
   "country": "Egypt",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "techveipex@gmail.com",
@@ -110,7 +113,6 @@
  {
   "company_name": "TEST",
   "country": "Egypt",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "techveipex@gmail.com",
@@ -126,7 +128,6 @@
  {
   "company_name": "TEST",
   "country": "Egypt",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "techveipex@gmail.com",
@@ -142,7 +143,6 @@
  {
   "company_name": "Sandoval Alford Inc",
   "country": "Palau",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "dowim@mailinator.com",
@@ -158,7 +158,6 @@
  {
   "company_name": "Lane and Bowman Plc",
   "country": "Peru",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "fagosa@mailinator.com",
@@ -174,7 +173,6 @@
  {
   "company_name": "Mullins Bush Co",
   "country": "Guam",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "cuvyqiq@mailinator.com",
@@ -190,7 +188,6 @@
  {
   "company_name": "dwa",
   "country": "Albania",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "techveipex@gmail.com",
@@ -206,7 +203,6 @@
  {
   "company_name": "Olsen and Moore Traders",
   "country": "Egypt",
-  "custom_is_partner": 1,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "nexyfop@mailinator.com",
@@ -222,7 +218,6 @@
  {
   "company_name": "12",
   "country": "Egypt",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "techveipex@gmail.com",
@@ -238,24 +233,32 @@
  {
   "company_name": "test Company",
   "country": "Egypt",
-  "custom_is_partner": 0,
   "docstatus": 0,
   "doctype": "Demo Form",
   "email_addrees": "techveipex@gmail.com",
   "full_name": "Tech Veipexvbb",
   "interested_in_services": [
    {
-    "interested_in_services": "Mobile Application"
+    "interested_in_services": "Mobile Application",
+    "parent": "lqv5ja0v7d",
+    "parentfield": "interested_in_services",
+    "parenttype": "Demo Form"
    }
   ],
   "interested_in_technology": [
    {
-    "interested_in_technology": "Cloud Collaboration"
+    "interested_in_technology": "Cloud Collaboration",
+    "parent": "lqv5ja0v7d",
+    "parentfield": "interested_in_technology",
+    "parenttype": "Demo Form"
    }
   ],
   "interstedin": [
    {
-    "interested_in_product": "dsll8invvo"
+    "interested_in_product": "dsll8invvo",
+    "parent": "lqv5ja0v7d",
+    "parentfield": "interstedin",
+    "parenttype": "Demo Form"
    }
   ],
   "message": "cvvxvx",

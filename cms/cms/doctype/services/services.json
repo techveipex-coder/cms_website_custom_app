@@ -12,7 +12,8 @@
   "service_description",
   "service_description_ar",
   "custom_icon",
-  "custom_service_icon"
+  "custom_service_icon",
+  "image"
  ],
  "fields": [
   {
@@ -59,13 +60,18 @@
    "fieldname": "custom_service_icon",
    "fieldtype": "Icon",
    "label": "Service Icon"
+  },
+  {
+   "fieldname": "image",
+   "fieldtype": "Attach",
+   "label": "image"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-10-29 11:42:49.623114",
- "modified_by": "v16@veipex.com",
+ "modified": "2026-11-10 17:01:43.352229",
+ "modified_by": "Administrator",
  "module": "Cms",
  "name": "Services",
  "naming_rule": "By fieldname",

@@ -15,6 +15,7 @@
   "key_feature",
   "sub_item_image",
   "sheet_url",
+  "assigned_to_series_number",
   "tab_2_tab",
   "page_details_section",
   "paner_of_page"
@@ -86,12 +87,18 @@
    "fieldname": "paner_of_page",
    "fieldtype": "Attach Image",
    "label": "Paner Of Page"
+  },
+  {
+   "fieldname": "assigned_to_series_number",
+   "fieldtype": "Link",
+   "label": "Assigned to Series Number ",
+   "options": "Series Sub Item"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-09-28 11:58:45.841008",
+ "modified": "2026-11-15 11:56:11.524894",
  "modified_by": "Administrator",
  "module": "Cms",
  "name": "Sub Item",
