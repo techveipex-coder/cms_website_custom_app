@@ -8,8 +8,8 @@
  "field_order": [
   "details_section",
   "member_name",
-  "phone_number",
   "role_of_member",
+  "department",
   "member_image",
   "display_order"
  ],
@@ -28,11 +28,6 @@
    "unique": 1
   },
   {
-   "fieldname": "phone_number",
-   "fieldtype": "Data",
-   "label": "Phone Number "
-  },
-  {
    "fieldname": "role_of_member",
    "fieldtype": "Data",
    "label": "Role of Member"
@@ -46,12 +41,17 @@
    "fieldname": "display_order",
    "fieldtype": "Int",
    "label": "Display Order"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "label": "Department"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-10-25 11:49:47.558607",
+ "modified": "2026-12-01 09:22:55.706008",
  "modified_by": "Administrator",
  "module": "Cms",
  "name": "Veipex Team Member",

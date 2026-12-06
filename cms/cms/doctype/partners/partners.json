@@ -1,16 +1,15 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "field:url",
+ "autoname": "field:custom_title",
  "creation": "2026-09-22 12:41:46.574564",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
   "details_section",
-  "description",
-  "logo",
-  "url",
-  "custom_title"
+  "custom_title",
+  "assigned_to_category",
+  "logo"
  ],
  "fields": [
   {
@@ -19,35 +18,29 @@
    "label": "Details"
   },
   {
-   "fieldname": "description",
-   "fieldtype": "Text Editor",
-   "in_list_view": 1,
-   "label": "Description",
-   "reqd": 1
-  },
-  {
    "fieldname": "logo",
    "fieldtype": "Attach Image",
    "label": "Logo",
    "reqd": 1
   },
   {
-   "fieldname": "url",
+   "fieldname": "custom_title",
    "fieldtype": "Data",
-   "label": "URL",
+   "label": "Title",
    "unique": 1
   },
   {
-   "fieldname": "custom_title",
-   "fieldtype": "Data",
-   "label": "Title"
+   "fieldname": "assigned_to_category",
+   "fieldtype": "Link",
+   "label": "Assigned to category",
+   "options": "Veipex-Partner Category"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-10-29 11:45:07.940680",
- "modified_by": "v16@veipex.com",
+ "modified": "2026-11-30 11:33:46.615412",
+ "modified_by": "Administrator",
  "module": "Cms",
  "name": "Partners",
  "naming_rule": "By fieldname",

@@ -12,7 +12,9 @@
   "description",
   "description_ar",
   "custom_image",
-  "custom_icon"
+  "custom_icon",
+  "page_style_tab",
+  "page_header"
  ],
  "fields": [
   {
@@ -55,13 +57,23 @@
    "fieldname": "custom_icon",
    "fieldtype": "Icon",
    "label": "Icon"
+  },
+  {
+   "fieldname": "page_style_tab",
+   "fieldtype": "Tab Break",
+   "label": "Page Style "
+  },
+  {
+   "fieldname": "page_header",
+   "fieldtype": "Attach",
+   "label": "Page Header "
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-10-29 11:46:51.881059",
- "modified_by": "v16@veipex.com",
+ "modified": "2026-11-25 14:23:19.161493",
+ "modified_by": "Administrator",
  "module": "Cms",
  "name": "Technology",
  "naming_rule": "Random",

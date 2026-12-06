@@ -9,7 +9,8 @@
   "details_section",
   "technology_item_name",
   "assigned_to_technology_category",
-  "description"
+  "description",
+  "image_of_teechnology_item"
  ],
  "fields": [
   {
@@ -37,13 +38,18 @@
    "fieldname": "description",
    "fieldtype": "Text Editor",
    "label": "Description"
+  },
+  {
+   "fieldname": "image_of_teechnology_item",
+   "fieldtype": "Attach",
+   "label": "Image Of Teechnology Item"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-09-28 11:09:21.870385",
- "modified_by": "v16@veipex.com",
+ "modified": "2026-11-24 10:00:32.824479",
+ "modified_by": "Administrator",
  "module": "Cms",
  "name": "Technology Item",
  "naming_rule": "Random",
