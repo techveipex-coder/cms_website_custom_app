@@ -2,6 +2,7 @@
 {
   "doctype": "Workspace",
   "name": "CMS",
+  "type": "Workspace",
   "label": "CMS",
   "title": "CMS",
   "module": "Cms",
