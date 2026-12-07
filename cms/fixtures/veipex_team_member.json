@@ -1,79 +1,145 @@
-{
- "actions": [],
- "allow_rename": 1,
- "autoname": "field:member_name",
- "creation": "2026-09-28 12:45:45.979312",
- "doctype": "DocType",
- "engine": "InnoDB",
- "field_order": [
-  "details_section",
-  "member_name",
-  "role_of_member",
-  "department",
-  "member_image",
-  "display_order"
- ],
- "fields": [
-  {
-   "fieldname": "details_section",
-   "fieldtype": "Section Break",
-   "label": "Details"
-  },
-  {
-   "fieldname": "member_name",
-   "fieldtype": "Data",
-   "in_list_view": 1,
-   "label": "Member Name",
-   "reqd": 1,
-   "unique": 1
-  },
-  {
-   "fieldname": "role_of_member",
-   "fieldtype": "Data",
-   "label": "Role of Member"
-  },
-  {
-   "fieldname": "member_image",
-   "fieldtype": "Attach Image",
-   "label": "Member Image"
-  },
-  {
-   "fieldname": "display_order",
-   "fieldtype": "Int",
-   "label": "Display Order"
-  },
-  {
-   "fieldname": "department",
-   "fieldtype": "Data",
-   "label": "Department"
-  }
- ],
- "grid_page_length": 50,
- "index_web_pages_for_search": 1,
- "links": [],
- "modified": "2026-12-01 09:22:55.706008",
- "modified_by": "Administrator",
- "module": "Cms",
- "name": "Veipex Team Member",
- "naming_rule": "By fieldname",
- "owner": "Administrator",
- "permissions": [
-  {
-   "create": 1,
-   "delete": 1,
-   "email": 1,
-   "export": 1,
-   "print": 1,
-   "read": 1,
-   "report": 1,
-   "role": "System Manager",
-   "share": 1,
-   "write": 1
-  }
- ],
- "row_format": "Dynamic",
- "rows_threshold_for_grid_search": 20,
- "sort_field": "modified",
- "sort_order": "DESC",
- "states": []
-}
+[
+ {
+  "department": null,
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Veipex Team Member",
+  "member_image": "/files/Ceo-image.jpeg",
+  "member_name": "Mona Abdelfatah",
+  "modified": "2026-12-01 12:02:17.958437",
+  "name": "Mona Abdelfatah",
+  "role_of_member": "Chairman & CEO"
+ },
+ {
+  "department": "Technical",
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Veipex Team Member",
+  "member_image": "/files/Mahmoud.jpeg",
+  "member_name": "Mahmoud Farouk",
+  "modified": "2026-12-02 09:46:08.833006",
+  "name": "Mahmoud Farouk",
+  "role_of_member": "Technical Support & Software Implementer"
+ },
+ {
+  "department": "Technical",
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Veipex Team Member",
+  "member_image": "/files/Shaimaa.jpeg",
+  "member_name": "Shaimaa Alaa",
+  "modified": "2026-12-01 12:32:25.737311",
+  "name": "Shaimaa Alaa",
+  "role_of_member": "Full Stack & Enterprise Solution Developer"
+ },
+ {
+  "department": "Technical",
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Veipex Team Member",
+  "member_image": "/files/Mohamed-Amin.jpeg",
+  "member_name": "Mohamed Amin",
+  "modified": "2026-12-02 09:44:11.809016",
+  "name": "Mohamed Amin",
+  "role_of_member": "Artificial Intelligence Engineeer"
+ },
+ {
+  "department": "Marketing",
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Veipex Team Member",
+  "member_image": "/files/Aisha.jpeg",
+  "member_name": "Aisha Ahmed",
+  "modified": "2026-12-02 09:46:42.596284",
+  "name": "Aisha Ahmed",
+  "role_of_member": "Content Creator & Social Media"
+ },
+ {
+  "department": "Marketing",
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Veipex Team Member",
+  "member_image": "/files/Steven.jpeg",
+  "member_name": "Steven Asaad",
+  "modified": "2026-12-02 09:42:53.183617",
+  "name": "Steven Asaad",
+  "role_of_member": "Visual Designer"
+ },
+ {
+  "department": "Marketing",
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Veipex Team Member",
+  "member_image": "/files/Lujain.jpeg",
+  "member_name": "Lujain Saad",
+  "modified": "2026-12-02 11:01:22.623366",
+  "name": "Lujain Saad",
+  "role_of_member": "Social Media Specialist (Intern)"
+ },
+ {
+  "department": "Sales",
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Veipex Team Member",
+  "member_image": "/files/Kareem.jpeg",
+  "member_name": "Kareem Khalil",
+  "modified": "2026-12-01 12:46:54.379825",
+  "name": "Kareem Khalil",
+  "role_of_member": "Sales Account Manager"
+ },
+ {
+  "department": "Sales",
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Veipex Team Member",
+  "member_image": "/files/Yehia.jpeg",
+  "member_name": "Yehia Mohamed",
+  "modified": "2026-12-01 13:04:10.569788",
+  "name": "Yehia Mohamed",
+  "role_of_member": "Sales Account Manager"
+ },
+ {
+  "department": "Sales",
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Veipex Team Member",
+  "member_image": "/files/Nevin.jpeg",
+  "member_name": "Neven Nour Eldeen",
+  "modified": "2026-12-02 09:43:44.132178",
+  "name": "Neven Nour Eldeen",
+  "role_of_member": "Sales Account Manager"
+ },
+ {
+  "department": "Managerial",
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Veipex Team Member",
+  "member_image": "/files/Rehab.jpeg",
+  "member_name": "Rehab Youssef",
+  "modified": "2026-12-02 09:42:25.649303",
+  "name": "Rehab Youssef",
+  "role_of_member": "General Accountant "
+ },
+ {
+  "department": "Pre-Sales",
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Veipex Team Member",
+  "member_image": "/files/Mai.jpeg",
+  "member_name": "Mai Mohamed",
+  "modified": "2026-12-02 11:36:22.254939",
+  "name": "Mai Mohamed",
+  "role_of_member": "Presales Engineer"
+ },
+ {
+  "department": "Sales",
+  "display_order": 0,
+  "docstatus": 0,
+  "doctype": "Veipex Team Member",
+  "member_image": "/files/Salma.jpeg",
+  "member_name": "Salma Amr",
+  "modified": "2026-12-01 15:38:26.029596",
+  "name": "Salma Amr",
+  "role_of_member": "Sales Account Manager"
+ }
+]

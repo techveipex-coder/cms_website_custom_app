@@ -266,3 +266,30 @@ fixtures = [
     "Partners",
     "Demo Form",
 ]
+fixtures = [
+    # CMS Workspace
+    {
+        "dt": "Workspace",
+        "filters": [
+            ["name", "=", "CMS"]
+        ]
+    },
+
+    # CMS Masters
+    "Products",
+    "Items",
+    "Sub Item List",
+    "Sub Item",
+    "Technology",
+    "Technology Item",
+    "Services",
+    "FAQS",
+    "Veipex-Presence",
+    "Partners",
+    "Demo Form",
+
+    # Additional CMS DocTypes
+    "Veipex about-us",
+    "Veipex Team Member",
+    "Veipex-Partner Category",
+]

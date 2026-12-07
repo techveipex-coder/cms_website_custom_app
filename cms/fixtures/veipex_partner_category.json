@@ -1,59 +1,26 @@
-{
- "actions": [],
- "allow_rename": 1,
- "autoname": "field:partner_category",
- "creation": "2026-11-29 17:23:53.506815",
- "doctype": "DocType",
- "engine": "InnoDB",
- "field_order": [
-  "details_section",
-  "partner_category",
-  "description"
- ],
- "fields": [
-  {
-   "fieldname": "details_section",
-   "fieldtype": "Section Break",
-   "label": "Details"
-  },
-  {
-   "fieldname": "partner_category",
-   "fieldtype": "Data",
-   "label": "Partner Category",
-   "unique": 1
-  },
-  {
-   "fieldname": "description",
-   "fieldtype": "Text Editor",
-   "label": "Description"
-  }
- ],
- "grid_page_length": 50,
- "index_web_pages_for_search": 1,
- "links": [],
- "modified": "2026-11-29 17:51:53.570161",
- "modified_by": "Administrator",
- "module": "Cms",
- "name": "Veipex-Partner Category",
- "naming_rule": "By fieldname",
- "owner": "Administrator",
- "permissions": [
-  {
-   "create": 1,
-   "delete": 1,
-   "email": 1,
-   "export": 1,
-   "print": 1,
-   "read": 1,
-   "report": 1,
-   "role": "System Manager",
-   "share": 1,
-   "write": 1
-  }
- ],
- "row_format": "Dynamic",
- "rows_threshold_for_grid_search": 20,
- "sort_field": "modified",
- "sort_order": "DESC",
- "states": []
-}
+[
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "Veipex-Partner Category",
+  "modified": "2026-11-30 11:07:20.610989",
+  "name": "Channal Partner",
+  "partner_category": "Channal Partner"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "Veipex-Partner Category",
+  "modified": "2026-11-29 17:47:12.729798",
+  "name": "Technology Partner",
+  "partner_category": "Technology Partner"
+ },
+ {
+  "description": null,
+  "docstatus": 0,
+  "doctype": "Veipex-Partner Category",
+  "modified": "2026-11-30 11:08:49.078242",
+  "name": "Business Partner",
+  "partner_category": "Business Partner"
+ }
+]
