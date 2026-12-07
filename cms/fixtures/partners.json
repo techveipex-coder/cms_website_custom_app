@@ -1,12 +1,254 @@
 [
  {
-  "custom_title": "Snom",
-  "description": "<div class=\"ql-editor read-mode\"><p>Snom\t</p></div>",
+  "assigned_to_category": "Channal Partner",
+  "custom_title": "New Corner",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/New-Corner.png",
+  "modified": "2026-11-30 12:51:50.706916",
+  "name": "New Corner"
+ },
+ {
+  "assigned_to_category": "Channal Partner",
+  "custom_title": "Ecca",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/Ecca-logo.png",
+  "modified": "2026-11-30 11:50:07.903824",
+  "name": "Ecca"
+ },
+ {
+  "assigned_to_category": "Channal Partner",
+  "custom_title": "Easy Link",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/sis-EasyLink.jpg",
+  "modified": "2026-11-30 11:50:36.234475",
+  "name": "Easy Link"
+ },
+ {
+  "assigned_to_category": "Channal Partner",
+  "custom_title": "C-Tech",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/C-tech-Logo.png",
+  "modified": "2026-11-30 11:51:00.801410",
+  "name": "C-Tech"
+ },
+ {
+  "assigned_to_category": "Technology Partner",
+  "custom_title": "Fortinet",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/fortinet-logo.png",
+  "modified": "2026-11-30 12:03:45.054182",
+  "name": "Fortinet"
+ },
+ {
+  "assigned_to_category": "Technology Partner",
+  "custom_title": "TP-Link",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/TPLINK_Logo_2.png",
+  "modified": "2026-11-30 12:08:47.481872",
+  "name": "TP-Link"
+ },
+ {
+  "assigned_to_category": "Technology Partner",
+  "custom_title": "Dell",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/Dell_Logo.png",
+  "modified": "2026-11-30 12:09:06.815134",
+  "name": "Dell"
+ },
+ {
+  "assigned_to_category": "Technology Partner",
+  "custom_title": "Microsoft",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/Microsoft-Logo.png",
+  "modified": "2026-11-30 12:09:36.414968",
+  "name": "Microsoft"
+ },
+ {
+  "assigned_to_category": "Technology Partner",
+  "custom_title": "Lenovo",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/Lenovo_Global_Corporate_Logo.png",
+  "modified": "2026-11-30 12:09:59.212494",
+  "name": "Lenovo"
+ },
+ {
+  "assigned_to_category": "Technology Partner",
+  "custom_title": "Ingram",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/Ingram_micro_logo.png",
+  "modified": "2026-11-30 12:10:20.834757",
+  "name": "Ingram"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "FAB-Bank",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/FAB-BANK.png",
+  "modified": "2026-11-30 12:31:35.538592",
+  "name": "FAB-Bank"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "Baylin-Technology",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/Baylin-technologies-logo.png",
+  "modified": "2026-11-30 12:34:17.571348",
+  "name": "Baylin-Technology"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "Hyndai",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/hyundai-logo.jpg",
+  "modified": "2026-11-30 12:36:36.898094",
+  "name": "Hyndai"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "Ashtoon-woods",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/ashton-woods-homes-logo.png",
+  "modified": "2026-11-30 12:38:34.884592",
+  "name": "Ashtoon-woods"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "panda-market",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/panda-market.png",
+  "modified": "2026-11-30 12:40:33.092421",
+  "name": "panda-market"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "Dina-Farms",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/Dina-farms.png",
+  "modified": "2026-11-30 12:46:56.434859",
+  "name": "Dina-Farms"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "Tribu-care",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/Tribu-care.png",
+  "modified": "2026-11-30 12:50:22.269895",
+  "name": "Tribu-care"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "Better-Life-care",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/better_life_care_logo.png",
+  "modified": "2026-11-30 12:55:33.977076",
+  "name": "Better-Life-care"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "Dubizzle",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/dubizzle_logo.png",
+  "modified": "2026-11-30 12:58:52.484312",
+  "name": "Dubizzle"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "Sharaf",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/sharaf_dg_logo.png",
+  "modified": "2026-11-30 14:47:10.276586",
+  "name": "Sharaf"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "TGI_Fridays",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/TGI_Fridays-Logo.wine.png",
+  "modified": "2026-11-30 15:08:05.180664",
+  "name": "TGI_Fridays"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "Costa",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/costa-2-logo-png-transparent.png",
+  "modified": "2026-11-30 15:09:14.661044",
+  "name": "Costa"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "Pizza-Hut",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/Pizza_Hut_2025.png",
+  "modified": "2026-11-30 15:11:10.527630",
+  "name": "Pizza-Hut"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "KFC",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/kfc_PNG8.png",
+  "modified": "2026-11-30 15:12:47.135353",
+  "name": "KFC"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "Teleperformance_logo",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/Teleperformance_logo.svg.webp",
+  "modified": "2026-11-30 15:16:13.578844",
+  "name": "Teleperformance_logo"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "Concentrix",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/Concentrix_logo.svg.webp",
+  "modified": "2026-11-30 15:26:09.623777",
+  "name": "Concentrix"
+ },
+ {
+  "assigned_to_category": null,
+  "custom_title": "https://snom.com",
   "docstatus": 0,
   "doctype": "Partners",
   "logo": "/files/logo_snom.webp",
   "modified": "2026-10-04 10:52:20.575054",
-  "name": "https://snom.com",
-  "url": "https://snom.com"
+  "name": "https://snom.com"
+ },
+ {
+  "assigned_to_category": "Business Partner",
+  "custom_title": "EVA-PHARMA",
+  "docstatus": 0,
+  "doctype": "Partners",
+  "logo": "/files/PHARMA.png",
+  "modified": "2026-11-30 12:43:46.376192",
+  "name": "EVA-PHARMA"
  }
 ]

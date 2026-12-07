@@ -1,9 +1,30 @@
 [
  {
+  "assigned_to_technology_category": "pgvbcacve6",
+  "description": "<div class=\"ql-editor read-mode\"><p>Automate high-volume customer calls, qualify leads, and manage routine inquiries with AI-powered voice solutions. Help your teams handle interactions more efficiently while maintaining consistent customer communication.</p></div>",
+  "docstatus": 0,
+  "doctype": "Technology Item",
+  "image_of_teechnology_item": "/files/Automated Voice & Calls.png",
+  "modified": "2026-12-03 10:45:29.546649",
+  "name": "ecvh0d5nar",
+  "technology_item_name": "AI Voice & Call Automation"
+ },
+ {
+  "assigned_to_technology_category": "pgvbcacve6",
+  "description": "<div class=\"ql-editor read-mode\"><p>Make customer communication more responsive with AI-powered WhatsApp solutions. Automate routine conversations, manage incoming inquiries, and streamline customer support through a channel customers already use.</p></div>",
+  "docstatus": 0,
+  "doctype": "Technology Item",
+  "image_of_teechnology_item": "/files/WhatsApp AI Automation.png",
+  "modified": "2026-12-03 10:52:09.711360",
+  "name": "ia1aas2c9n",
+  "technology_item_name": "WhatsApp AI Automation"
+ },
+ {
   "assigned_to_technology_category": "Business Application & Productivity Solutions",
   "description": "<div class=\"ql-editor read-mode\"><p>Streamline and manage your core business operations with integrated ERP solutions that connect finance, sales, inventory, HR, and other essential processes in one centralized platform.</p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:07:03.778608",
   "name": "Enterprise Resource Planning",
   "technology_item_name": "Enterprise Resource Planning"
@@ -13,6 +34,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Empower your teams with productivity tools and real-time analytics that provide actionable insights, improve performance, and support smarter business decisions.</p><p><br></p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:07:16.116276",
   "name": "ol0v1hj2i3",
   "technology_item_name": "Workforce Productivity & Analytics"
@@ -22,6 +44,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Simplify sales and inventory management with cloud-based POS solutions that provide real-time stock visibility, faster transactions, and centralized control across your business.</p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:07:41.116598",
   "name": "Cloud POS & Inventory",
   "technology_item_name": "Cloud POS & Inventory"
@@ -31,6 +54,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Protect sensitive business information with advanced DLP solutions that identify, monitor, and prevent unauthorized access, sharing, or leakage of critical data.</p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:08:40.654844",
   "name": "Data Loss Prevention (DLP)",
   "technology_item_name": "Data Loss Prevention (DLP)"
@@ -40,6 +64,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Secure digital identities, devices, and communications with PKI and identity security solutions that provide strong authentication, encryption, and trusted access across your organization.</p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:08:49.892926",
   "name": "PKI & Identity Security",
   "technology_item_name": "PKI & Identity Security"
@@ -49,6 +74,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Strengthen your organization's security and compliance posture with GRC solutions that help manage risks, meet regulatory requirements, and establish effective governance processes.</p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:09:02.965350",
   "name": "Governance, Risk & Compliance (GRC)",
   "technology_item_name": "Governance, Risk & Compliance (GRC)"
@@ -58,6 +84,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Modernize business communications with secure, scalable cloud-based IP PBX solutions that simplify call management, reduce infrastructure costs, and enable flexible communication from anywhere.</p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:09:36.080537",
   "name": "Cloud IP PBX",
   "technology_item_name": "Cloud IP PBX"
@@ -67,6 +94,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Turn computers and mobile devices into powerful business communication tools with secure softphone solutions for making and receiving calls from anywhere with an internet connection.</p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:09:46.056652",
   "name": "Softphones",
   "technology_item_name": "Softphones"
@@ -76,6 +104,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Deliver connected customer experiences across voice, chat, email, social media, and other channels through centralized contact center solutions that improve engagement and service efficiency.</p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:09:55.628761",
   "name": "Omnichannel Contact Centers",
   "technology_item_name": "Omnichannel Contact Centers"
@@ -85,6 +114,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Enhance business communication with reliable Voice over IP solutions that deliver high-quality, cost-effective voice services while providing the flexibility to scale as your business grows.</p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:10:09.381387",
   "name": "VoIP",
   "technology_item_name": "VoIP"
@@ -94,6 +124,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Enable natural, intelligent interactions with AI-powered conversational solutions that understand user needs, provide instant responses, and deliver personalized experiences around the clock.</p><p><br></p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:10:39.467058",
   "name": "gf5vbd3gs8",
   "technology_item_name": "Conversational AI"
@@ -103,6 +134,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Enhance customer engagement with intelligent chatbots for websites and mobile apps that answer questions, guide users, automate support, and generate leads 24/7.</p><p><br></p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:10:47.845562",
   "name": "hnlev3paeo",
   "technology_item_name": "Website & App Chatbots"
@@ -112,6 +144,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Transform WhatsApp into an intelligent customer engagement channel with AI-powered systems that automate conversations, handle inquiries, provide support, and streamline business processes.</p><p><br></p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:10:55.398984",
   "name": "WhatsApp AI Systems",
   "technology_item_name": "WhatsApp AI Systems"
@@ -121,6 +154,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Automate customer interactions with AI-powered voice and calling solutions that handle inbound and outbound calls, qualify leads, provide information, and deliver consistent customer support.</p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-10-05 11:11:07.038704",
   "name": "Automated Voice & Calls",
   "technology_item_name": "Automated Voice & Calls"
@@ -130,6 +164,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>cloud description</p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-09-20 10:53:54.193097",
   "name": "Cloud Collaboration",
   "technology_item_name": "Cloud Collaboration"
@@ -139,6 +174,7 @@
   "description": "<div class=\"ql-editor read-mode\"><p>Enterprises Resource Planning</p></div>",
   "docstatus": 0,
   "doctype": "Technology Item",
+  "image_of_teechnology_item": null,
   "modified": "2026-09-17 16:28:41.794100",
   "name": "ERP",
   "technology_item_name": "ERP"
